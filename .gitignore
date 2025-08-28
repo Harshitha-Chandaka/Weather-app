@@ -1,0 +1,10 @@
+# Python/Flask backend
+/weather-app-backend/env/
+/weather-app-backend/.env
+/weather-app-backend/__pycache__/
+*.pyc
+
+# Node/React frontend
+/weather-app-frontend/node_modules/
+/weather-app-frontend/build/
+.DS_Store
